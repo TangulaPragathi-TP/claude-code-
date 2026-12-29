@@ -1,0 +1,11 @@
+import Assistant from '../components/Assistant.jsx';
+export default function Home() {
+  return (<>
+    <header><h1>AROGYAVANI</h1><p>Speak once. Get a safe next step.</p></header>
+    <main><Assistant /></main>
+    <footer>
+      <p>Health information only, not a diagnosis. In an emergency call <a href="tel:112">112</a>. Do not enter names or ID numbers; messages are processed by Google Gemini.</p>
+      <p>Team VELTRIX, Team ID AG077</p>
+    </footer>
+  </>);
+}
